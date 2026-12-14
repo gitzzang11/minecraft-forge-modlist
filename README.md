@@ -13,11 +13,12 @@
 
 ---
 
-## 📥 원클릭 모드팩 다운로드
-
-서버 접속에 필요한 모든 모드 파일(.jar)을 한 번에 다운로드할 수 있는 통합 압축 패키지입니다.
+## 📥 원클릭 모드팩 다운로드 & 자동 업데이터
 
 <p align="center">
+  <a href="https://github.com/gitzzang11/minecraft-forge-modlist/releases/latest/download/update-modpack.bat">
+    <img src="https://img.shields.io/badge/⚡_원클릭_자동_업데이터_다운로드-update--modpack.bat-F59E0B?style=for-the-badge" alt="Auto Updater" />
+  </a>
   <a href="https://github.com/gitzzang11/minecraft-forge-modlist/releases/latest/download/mods-forge-1.20.1.zip">
     <img src="https://img.shields.io/badge/📦_mods--forge--1.20.1.zip_다이렉트_다운로드-823MB-10B981?style=for-the-badge" alt="Direct Download" />
   </a>
@@ -26,11 +27,20 @@
   </a>
 </p>
 
+- ⚡ **[추천] 원클릭 자동 업데이터:** [update-modpack.bat](https://github.com/gitzzang11/minecraft-forge-modlist/releases/latest/download/update-modpack.bat) (저장소 파일: [`update-modpack.bat`](update-modpack.bat))
 - 🔗 **최신 릴리즈 페이지:** [GitHub Releases Latest](https://github.com/gitzzang11/minecraft-forge-modlist/releases/latest)
-- 💾 **모드팩 다이렉트 다운로드:** [mods-forge-1.20.1.zip](https://github.com/gitzzang11/minecraft-forge-modlist/releases/latest/download/mods-forge-1.20.1.zip)
+- 💾 **모드팩 수동 다운로드:** [mods-forge-1.20.1.zip](https://github.com/gitzzang11/minecraft-forge-modlist/releases/latest/download/mods-forge-1.20.1.zip)
 - 🎨 **한국어 번역 리소스팩 다운로드:** [KoreanModTranslations-1.20.1.zip](https://github.com/gitzzang11/minecraft-forge-modlist/releases/latest/download/KoreanModTranslations-1.20.1.zip) (저장소 경로: [`resourcepacks/KoreanModTranslations-1.20.1.zip`](resourcepacks/KoreanModTranslations-1.20.1.zip))
 
-> ### 🛠️ 간편 설치 가이드 (반드시 필독!)
+> ### ⚡ [가장 쉬운 방법] 자동 업데이터 사용법 (Windows)
+> 1. 위 **`update-modpack.bat`** 버튼을 눌러 파일을 다운로드합니다. *(최초 1회만 받으면 됩니다!)*
+> 2. 마인크래프트가 꺼진 상태에서 `update-modpack.bat`을 **더블클릭**합니다.
+>    - Windows에서 "PC 보호(SmartScreen)" 창이 뜨면 **`추가 정보` → `실행`**을 누르세요.
+> 3. 자동으로 CurseForge Forge 1.20.1 프로필 폴더를 찾아 표시해 줍니다. (번호 선택 또는 폴더 직접 선택, 다음부터는 자동 기억)
+> 4. 구버전/충돌 모드만 백업 폴더로 치우고 **최신 모드 150개 + 한글 리소스팩을 한 번에 설치**해 줍니다.
+> 5. 이후 서버 모드가 업데이트될 때마다 **저장해 둔 `update-modpack.bat`을 다시 더블클릭**하기만 하면 됩니다!
+
+> ### 🛠️ 수동 설치 가이드 (직접 ZIP 받아서 넣을 경우)
 > 1. 위 버튼 또는 링크를 눌러 `mods-forge-1.20.1.zip` 파일을 다운로드합니다.
 > 2. 실제 사용하는 Forge/CurseForge 프로필의 게임 폴더를 엽니다. CurseForge에서는 해당 프로필의 우측 메뉴 **폴더 열기(Open Folder)**를 사용하세요.
 > 3. **[🚨 필수] 기존 `mods` 폴더를 완전히 비우세요!**
