@@ -1390,46 +1390,6 @@
     "Authors": "CreativeMD"
   },
   {
-    "Name": "WATERFrAMES",
-    "ModId": "waterframes",
-    "Version": "2.1.22",
-    "FileName": "waterframes-FORGE-mc1.20.1-v2.1.22.jar",
-    "FileSize": "0.24 MB",
-    "Url": "https://www.curseforge.com/minecraft/mc-mods/waterframes",
-    "Description": "Display custom video and pictures in your world.",
-    "Authors": "SrRapero720"
-  },
-  {
-    "Name": "WATERMeDIA",
-    "ModId": "watermedia",
-    "Version": "2.1.37",
-    "FileName": "watermedia-2.1.37.jar",
-    "FileSize": "35.33 MB",
-    "Url": "https://www.curseforge.com/minecraft/mc-mods/watermedia",
-    "Description": "Library with an API for multimedia integration with Minecraft.",
-    "Authors": "SrRapero720, Goedix"
-  },
-  {
-    "Name": "WATERViSION",
-    "ModId": "watervision",
-    "Version": "0.1.0-alpha",
-    "FileName": "watervision-FG-mc1.20.1-v0.1.0-alpha.jar",
-    "FileSize": "0.08 MB",
-    "Url": "https://www.curseforge.com/minecraft/mc-mods/watervision",
-    "Description": "Record, watch, and broadcast videos in game.",
-    "Authors": "SrRapero720"
-  },
-  {
-    "Name": "WATERMeDIA: Youtube Extension",
-    "ModId": "watermedia_youtube_plugin",
-    "Version": "2.1.2",
-    "FileName": "watermedia_youtube_plugin-2.1.2.jar",
-    "FileSize": "3.65 MB",
-    "Url": "https://www.curseforge.com/minecraft/mc-mods/watermedia-yt-plugin",
-    "Description": "Plugin for WATERMeDIA that adds YouTube as a media source.",
-    "Authors": "SrRapero720"
-  },
-  {
     "Name": "Loot Journal",
     "ModId": "loot_journal",
     "Version": "6.2.1",
@@ -1468,5 +1428,75 @@
     "Url": "https://www.curseforge.com/minecraft/mc-mods/korean-delight",
     "Description": "Traditional Korean food, crops, and the Presser for Farmers Delight.",
     "Authors": "someoneice, SACOMO"
+  },
+  {
+    "Name": "Mace Combat Backport",
+    "ModId": "mace_port",
+    "Version": "3.0.4",
+    "FileName": "mace_port-3.0.4-1.20.1.jar",
+    "FileSize": "0.67 MB",
+    "Url": "https://modrinth.com/mod/mace-combat-backport",
+    "Description": "Backport of mace combat: mace item, mace enchantments, and wind charge.",
+    "Authors": "Undying"
+  },
+  {
+    "Name": "Backported Spears",
+    "ModId": "spears",
+    "Version": "1.5.2",
+    "FileName": "spear-backport-forge-1.5.2-1.20.1.jar",
+    "FileSize": "0.97 MB",
+    "Url": "https://modrinth.com/mod/backported-spears",
+    "Description": "A mod that tries to accurately backport the spears.",
+    "Authors": "N0t_UN_Owen/NotUnaNancyOwen"
+  },
+  {
+    "Name": "Grand Teleport",
+    "ModId": "gtalike_teleport",
+    "Version": "1.20.1-forge-build300",
+    "FileName": "grand-teleport-forge-1.20.1-forge-build300.jar",
+    "FileSize": "1.10 MB",
+    "Url": "https://modrinth.com/mod/gtp",
+    "Description": "Adds a cinematic GTA-style teleport camera transition for /tp and Waystones.",
+    "Authors": "Codex, hookuru_"
+  },
+  {
+    "Name": "Dream Displays",
+    "ModId": "dreamdisplays",
+    "Version": "1.10.12",
+    "FileName": "dreamdisplays-forge-1.20.1-1.10.12.jar",
+    "FileSize": "25.71 MB",
+    "Url": "https://modrinth.com/mod/dreamdisplays",
+    "Description": "Create in-game screens to stream YouTube and other videos in Minecraft.",
+    "Authors": "arnodoelinger, INotSleep, Kolyakot33, Toffikk"
+  },
+  {
+    "Name": "WATERFrAMES",
+    "ModId": "waterframes",
+    "Version": "3.0.0-alpha.2",
+    "FileName": "waterframes-FORGE-mc1.20.1-v3.0.0-alpha.2.jar",
+    "FileSize": "0.55 MB",
+    "Url": "https://modrinth.com/mod/waterframes",
+    "Description": "Display custom video and pictures in your world.",
+    "Authors": "SrRapero720"
+  },
+  {
+    "Name": "WATERMeDIA",
+    "ModId": "watermedia",
+    "Version": "3.0.4",
+    "FileName": "watermedia-3.0.4.jar",
+    "FileSize": "3.32 MB",
+    "Url": "https://modrinth.com/mod/watermedia",
+    "Description": "Multimedia engine providing FFmpeg/Java decoding and OpenGL/Vulkan rendering.",
+    "Authors": "SrRapero720"
+  },
+  {
+    "Name": "WATERMeDIA: Binaries",
+    "ModId": "watermedia_binaries",
+    "Version": "3.0.4",
+    "FileName": "watermedia_binaries-3.0.4.jar",
+    "FileSize": "145.45 MB",
+    "Url": "https://modrinth.com/mod/watermedia-binaries",
+    "Description": "Native FFmpeg and platform binaries required by WATERMeDIA 3.x on clients.",
+    "Authors": "SrRapero720"
   }
 ]
