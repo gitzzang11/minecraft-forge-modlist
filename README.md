@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/📦_mods--forge--1.20.1.zip_다이렉트_다운로드-823MB-10B981?style=for-the-badge" alt="Direct Download" />
   </a>
   <a href="https://github.com/gitzzang11/minecraft-forge-modlist/releases/latest/download/KoreanModTranslations-1.20.1.zip">
-    <img src="https://img.shields.io/badge/🎨_KoreanModTranslations--1.20.1.zip_한글패치_다운로드-208KB-3B82F6?style=for-the-badge" alt="Korean Translation Pack" />
+    <img src="https://img.shields.io/badge/🎨_KoreanModTranslations--1.20.1.zip_한글패치_다운로드-225KB-3B82F6?style=for-the-badge" alt="Korean Translation Pack" />
   </a>
 </p>
 
@@ -54,7 +54,7 @@
 > 6. 마인크래프트 실행기에서 **Forge 1.20.1 (47.4.10 권장)** 프로필로 실행하여 서버에 접속합니다.
 > 7. **[🎨 선택/권장] 한국어 번역 리소스팩 적용:**
 >    - `KoreanModTranslations-1.20.1.zip`을 다운로드하여 게임 폴더의 `resourcepacks` 폴더에 넣습니다. (압축 해제 금지)
->    - 게임 실행 후 **[설정] > [리소스 팩]**에서 활성화하면 80여 개 주요 모드의 한글화가 적용됩니다.
+>    - 게임 실행 후 **[설정] > [리소스 팩]**에서 활성화하면 97개 주요 모드의 한글화가 적용됩니다.
 > 
 > 💡 **메모리(RAM) 권장 설정:** 마인크래프트 런처 프로필 설정에서 JVM 메모리를 **6GB ~ 8GB** (예: -Xmx8G) 할당하면 훨씬 부드럽게 플레이할 수 있습니다.
 
