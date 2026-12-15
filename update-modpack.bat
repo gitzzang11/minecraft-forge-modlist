@@ -318,6 +318,11 @@ try {
                 $expectedSums[$Matches[2].Trim()] = $Matches[1].ToLowerInvariant()
             }
         }
+        foreach ($a in $release.assets) {
+            if ($a.digest -and ($a.digest -match '^sha256:([0-9a-fA-F]{64})$')) {
+                $expectedSums[$a.name] = $Matches[1].ToLowerInvariant()
+            }
+        }
 
         $manifest = Get-Content -LiteralPath $manifestPath -Raw -Encoding UTF8 | ConvertFrom-Json
         $manifestByFile = @{}
