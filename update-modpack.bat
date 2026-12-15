@@ -429,11 +429,26 @@ try {
         $needRpUpdate = $false
         if ($null -ne $rpAsset) {
             $localRp = Join-Path $rpDir 'KoreanModTranslations-1.20.1.zip'
-            if (-not (Test-Path -LiteralPath $localRp -PathType Leaf)) {
-                $needRpUpdate = $true
+            $rpExists = Test-Path -LiteralPath $localRp -PathType Leaf
+            $rpOutdated = $false
+            if (-not $rpExists) {
+                $rpOutdated = $true
             } elseif ($expectedSums.ContainsKey('KoreanModTranslations-1.20.1.zip')) {
                 if ((Get-FileSha256 $localRp) -ne $expectedSums['KoreanModTranslations-1.20.1.zip']) {
+                    $rpOutdated = $true
+                }
+            }
+            if ($rpOutdated) {
+                Write-Host ""
+                if ($rpExists) {
+                    $ansRp = Read-Host "한국어 번역 리소스팩(KoreanModTranslations-1.20.1.zip)의 새 버전이 있습니다. 업데이트할까요? [Y/n]"
+                } else {
+                    $ansRp = Read-Host "한국어 번역 리소스팩(KoreanModTranslations-1.20.1.zip, 선택 사항)을 함께 설치할까요? [Y/n]"
+                }
+                if ([string]::IsNullOrWhiteSpace($ansRp) -or $ansRp -match '^[Yy]') {
                     $needRpUpdate = $true
+                } else {
+                    Write-Host "한국어 번역 리소스팩 다운로드를 건너뜁니다." -ForegroundColor DarkYellow
                 }
             }
         }
