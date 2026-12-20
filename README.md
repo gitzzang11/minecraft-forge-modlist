@@ -3,8 +3,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Minecraft-1.20.1-2ea44f?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1" />
   <img src="https://img.shields.io/badge/Forge-47.4.10-orange?style=for-the-badge" alt="Forge 47.4.10" />
-  <img src="https://img.shields.io/badge/Total_Mods-150개-0284c7?style=for-the-badge" alt="Total Mods" />
-  <img src="https://img.shields.io/badge/Total_Size-861.90_MB-6366f1?style=for-the-badge" alt="Total Size" />
+  <img src="https://img.shields.io/badge/Total_Mods-152개-0284c7?style=for-the-badge" alt="Total Mods" />
+  <img src="https://img.shields.io/badge/Total_Size-878.31_MB-6366f1?style=for-the-badge" alt="Total Size" />
   <img src="https://img.shields.io/badge/Java-17_LTS-b45309?style=for-the-badge" alt="Java 17" />
 </p>
 
@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/badge/⚡_원클릭_자동_업데이터_다운로드-update--modpack.bat-F59E0B?style=for-the-badge" alt="Auto Updater" />
   </a>
   <a href="https://github.com/gitzzang11/minecraft-forge-modlist/releases/latest/download/mods-forge-1.20.1.zip">
-    <img src="https://img.shields.io/badge/📦_mods--forge--1.20.1.zip_다이렉트_다운로드-823MB-10B981?style=for-the-badge" alt="Direct Download" />
+    <img src="https://img.shields.io/badge/📦_mods--forge--1.20.1.zip_다이렉트_다운로드-838MB-10B981?style=for-the-badge" alt="Direct Download" />
   </a>
   <a href="https://github.com/gitzzang11/minecraft-forge-modlist/releases/latest/download/KoreanModTranslations-1.20.1.zip">
     <img src="https://img.shields.io/badge/🎨_KoreanModTranslations--1.20.1.zip_한글패치_다운로드-225KB-3B82F6?style=for-the-badge" alt="Korean Translation Pack" />
@@ -37,7 +37,7 @@
 > 2. 마인크래프트가 꺼진 상태에서 `update-modpack.bat`을 **더블클릭**합니다.
 >    - Windows에서 "PC 보호(SmartScreen)" 창이 뜨면 **`추가 정보` → `실행`**을 누르세요.
 > 3. 자동으로 CurseForge Forge 1.20.1 프로필 폴더를 찾아 표시해 줍니다. (번호 선택 또는 폴더 직접 선택, 다음부터는 자동 기억)
-> 4. 구버전/충돌 모드만 백업 폴더로 치우고 **최신 모드 150개를 설치**합니다. 한글 리소스팩(`KoreanModTranslations-1.20.1.zip`)은 설치 여부를 선택(`[Y/n]`)할 수 있습니다.
+> 4. 구버전/충돌 모드만 백업 폴더로 치우고 **최신 모드 152개를 설치**합니다. 한글 리소스팩(`KoreanModTranslations-1.20.1.zip`)은 설치 여부를 선택(`[Y/n]`)할 수 있습니다.
 > 5. 이후 서버 모드가 업데이트될 때마다 **저장해 둔 `update-modpack.bat`을 다시 더블클릭**하기만 하면 됩니다!
 
 > ### 🛠️ 수동 설치 가이드 (직접 ZIP 받아서 넣을 경우)
@@ -45,10 +45,10 @@
 > 2. 실제 사용하는 Forge/CurseForge 프로필의 게임 폴더를 엽니다. CurseForge에서는 해당 프로필의 우측 메뉴 **폴더 열기(Open Folder)**를 사용하세요.
 > 3. **[🚨 필수] 기존 `mods` 폴더를 완전히 비우세요!**
 >    - 기존 `mods` 폴더 안의 모든 파일을 삭제(또는 백업 후 비우기)하여 빈 폴더로 만듭니다.
->    - **기존 폴더에 그대로 덮어쓰기하면 절대로 안 됩니다!** 구버전 잔여 파일(예: `CreativeCore`, `JEI`, `mezz_config` 등)과 신버전이 공존하여 서버 접속 시 `mismatched mod list` 오류로 즉시 튕깁니다.
+>    - **기존 폴더에 그대로 덮어쓰기하면 절대로 안 됩니다!** 구버전 잔여 파일(예: `CreativeCore`, `JEI`, `Sophisticated` 등)과 신버전이 공존하여 서버 접속 시 `mismatched mod list` 오류로 즉시 튕깁니다.
 > 4. **[🚨 필수] ZIP 압축을 풀어서 넣으세요!**
 >    - `mods-forge-1.20.1.zip` 파일 통째로 넣으면 게임이 모드를 인식하지 못합니다.
->    - 압축 해제 후 나온 **150개의 `.jar` 파일들을 `mods` 폴더 안에 직접** 넣습니다.
+>    - 압축 해제 후 나온 **152개의 `.jar` 파일들을 `mods` 폴더 안에 직접** 넣습니다.
 > 5. **[🚨 금지] CurseForge에서 '모두 업데이트(Update All)'를 누르지 마세요!**
 >    - 업데이트를 누르면 서버와 모드 채널 규격이 어긋나 접속이 차단됩니다.
 > 6. 마인크래프트 실행기에서 **Forge 1.20.1 (47.4.10 권장)** 프로필로 실행하여 서버에 접속합니다.
@@ -57,6 +57,17 @@
 >    - 게임 실행 후 **[설정] > [리소스 팩]**에서 활성화하면 97개 주요 모드의 한글화가 적용됩니다.
 > 
 > 💡 **메모리(RAM) 권장 설정:** 마인크래프트 런처 프로필 설정에서 JVM 메모리를 **6GB ~ 8GB** (예: -Xmx8G) 할당하면 훨씬 부드럽게 플레이할 수 있습니다.
+
+---
+
+### 2026-12-20 전체 모드 최신화 릴리스 (152개 모드)
+
+- **공통 모드 44개 업데이트 + 신규 필수 의존성 2개 추가 + 클라이언트 전용 `Loot Journal` 7.1.0 업데이트** (사용자 PC 전용 모드 3종 포함 총 50건 최신화)
+  - 주요 업데이트: **Dream Displays** `1.10.13`, **Create: Steam 'n' Rails** `1.7.4` (Create 6 정식 호환), **Create: Enchantment Industry** `2.5.4b` (+ **Create: Dragons Plus** `1.11.9`), **Create: Copycats+** `3.0.10`, **Create: Connected** `1.2.4`, **Create: Central Kitchen** `1.5.1`, **Create Stuff 'N Additions** `2.1.5a`, **JEI** `15.75.0.244` (+ **MezzConfig** `0.7.6`), **Fragmentum** `5.6.0` + **Aquamirae** `7.1.14` + **Loot Journal** `7.1.0`, **Sophisticated Core `1.5.49` / Backpacks `3.26.27` / Storage `1.5.31`**, **Simply Swords** `1.70.2`, **Iron's Spells** `3.16.5` + **Iron's Lib** `2.5.0` + **GeckoLib** `4.8.6`, **Farmer's Delight** `1.3.4`, **ModernFix** `5.28.14`, **Xaero's Minimap `26.6.0` / World Map `1.47.0`**, **Backported Spears** `1.6.0`, **Supplementaries** `3.1.45` + **Moonlight** `2.16.39`, **Waystones** `14.1.21` + **Balm** `7.3.44`, **Jade** `11.13.4`, **CreativeCore** `2.12.44`, **Cloth Config** `11.1.165`, **Puzzles Lib** `8.1.36`, **Kotlin for Forge** `4.13.0` 등
+  - **Forge 47.4.10 호환 유지:** `Amber`, `Liteminer`(+`Konfig`)는 Forge `47.4.16+`를 요구하여 기존 런처 프로필 호환성을 위해 현재 버전을 유지했습니다.
+  - **`update-modpack.bat` 갱신:** 이제 JEI `15.75+` 필수 의존성인 `mezz_config`를 구버전 제거 목록에서 제외했습니다.
+- **모드 구성 (총 152개):** 서버 공통 150개 + 클라이언트 전용 2개(`Loot Journal 7.1.0`, `WATERMeDIA: Binaries 3.0.4` / 서버 전용 `Manager Whispers`, `Container Audit` 제외)
+- 임시 월드 서버 부팅 테스트 통과 (`Done (33.035s)`, 정상 종료) 및 152개 JAR SHA-256 무결성 검증 완료
 
 ---
 
@@ -110,162 +121,164 @@
 
 ---
 
-## 📋 전체 모드 상세 목록 (총 150개)
+## 📋 전체 모드 상세 목록 (총 152개)
 
 | # | 모드 이름 (공식 사이트 링크) | Mod ID | 파일명 (.jar) | 파일 크기 |
 | :-: | :--- | :--- | :--- | :-: |
-| 1 | [**Alex's Caves** 🔗](https://www.curseforge.com/minecraft/mc-mods/alexs-caves) | `alexscaves` | `alexscaves-2.0.2.jar` | 71.4 MB |
+| 1 | [**Alex's Caves** 🔗](https://www.curseforge.com/minecraft/mc-mods/alexs-caves) | `alexscaves` | `alexscaves-2.0.2.jar` | 71.40 MB |
 | 2 | [**Alex's Mobs** 🔗](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) | `alexsmobs` | `alexsmobs-1.22.9.jar` | 25.13 MB |
 | 3 | [**Amber** 🔗](https://www.curseforge.com/minecraft/mc-mods/amber-lib) | `amber` | `amber-forge-1.20.1-1.3.0-beta.2+1.20.1.jar` | 0.08 MB |
 | 4 | [**Amendments** 🔗](https://www.curseforge.com/minecraft/mc-mods/amendments) | `amendments` | `amendments-1.20-2.2.6.jar` | 1.25 MB |
 | 5 | [**Apple Crates** 🔗](https://www.curseforge.com/minecraft/mc-mods/apple-crates) | `applecrates` | `applecrates-forge-1.20.1-3.2.1.jar` | 0.23 MB |
 | 6 | [**AppleSkin** 🔗](https://www.curseforge.com/minecraft/mc-mods/appleskin) | `appleskin` | `appleskin-forge-mc1.20.1-2.5.1.jar` | 0.05 MB |
-| 7 | [**Aquamirae** 🔗](https://www.curseforge.com/minecraft/mc-mods/aquamirae) | `aquamirae` | `aquamirae-forge-1.20.1-7.1.13.jar` | 24.72 MB |
+| 7 | [**Aquamirae** 🔗](https://www.curseforge.com/minecraft/mc-mods/aquamirae) | `aquamirae` | `aquamirae-forge-1.20.1-7.1.14.jar` | 24.72 MB |
 | 8 | [**Architectury** 🔗](https://www.curseforge.com/minecraft/mc-mods/architectury-api) | `architectury` | `architectury-9.2.14-forge.jar` | 0.55 MB |
-| 9 | [**Artifacts** 🔗](https://www.curseforge.com/minecraft/mc-mods/artifacts) | `artifacts` | `artifacts-forge-9.5.19.jar` | 0.81 MB |
-| 10 | [**Balm** 🔗](https://www.curseforge.com/minecraft/mc-mods/balm) | `balm` | `balm-forge-1.20.1-7.3.42.jar` | 0.54 MB |
-| 11 | [**Create: Bells & Whistles** 🔗](https://www.curseforge.com/minecraft/mc-mods/bellsandwhistles) | `bellsandwhistles` | `bellsandwhistles-0.4.5-1.20.x-Create6.0+.jar` | 0.19 MB |
+| 9 | [**Artifacts** 🔗](https://www.curseforge.com/minecraft/mc-mods/artifacts) | `artifacts` | `artifacts-forge-9.5.20.jar` | 0.81 MB |
+| 10 | [**Backported Spears** 🔗](https://modrinth.com/mod/backported-spears) | `spears` | `spear-backport-forge-1.6.0-1.20.1.jar` | 0.99 MB |
+| 11 | [**Balm** 🔗](https://www.curseforge.com/minecraft/mc-mods/balm) | `balm` | `balm-forge-1.20.1-7.3.44.jar` | 0.54 MB |
 | 12 | [**Better Combat** 🔗](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) | `bettercombat` | `bettercombat-forge-1.9.0+1.20.1.jar` | 1.01 MB |
-| 13 | [**Bosses'Rise** 🔗](https://www.curseforge.com/minecraft/mc-mods/bossesrise) | `block_factorys_bosses` | `block_factorys_bosses-2.1.2-forge-1.20.1.jar` | 22.85 MB |
-| 14 | [**Blue Skies** 🔗](https://www.curseforge.com/minecraft/mc-mods/blue-skies) | `blue_skies` | `blue_skies-1.20.1-1.3.31.jar` | 79.69 MB |
-| 15 | [**Blueprint** 🔗](https://www.curseforge.com/minecraft/mc-mods/blueprint) | `blueprint` | `blueprint-1.20.1-7.1.4.jar` | 1.11 MB |
-| 16 | [**Born in Chaos** 🔗](https://www.curseforge.com/minecraft/mc-mods/born-in-chaos) | `born_in_chaos_v1` | `born_in_chaos_[Forge]1.20.1_1.7.5.jar` | 11.29 MB |
+| 13 | [**Blue Skies** 🔗](https://www.curseforge.com/minecraft/mc-mods/blue-skies) | `blue_skies` | `blue_skies-1.20.1-1.3.31.jar` | 79.69 MB |
+| 14 | [**Blueprint** 🔗](https://www.curseforge.com/minecraft/mc-mods/blueprint) | `blueprint` | `blueprint-1.20.1-7.1.5.jar` | 1.11 MB |
+| 15 | [**Born in Chaos** 🔗](https://www.curseforge.com/minecraft/mc-mods/born-in-chaos) | `born_in_chaos_v1` | `born_in_chaos_[Forge]1.20.1_1.7.5.jar` | 11.29 MB |
+| 16 | [**Bosses'Rise** 🔗](https://www.curseforge.com/minecraft/mc-mods/bossesrise) | `block_factorys_bosses` | `block_factorys_bosses-2.1.2-forge-1.20.1.jar` | 22.85 MB |
 | 17 | [**Brewin' And Chewin'** 🔗](https://www.curseforge.com/minecraft/mc-mods/brewin-and-chewin) | `brewinandchewin` | `BrewinAndChewin-1.20.1-3.2.1.jar` | 1.15 MB |
 | 18 | [**Caelus API** 🔗](https://www.curseforge.com/minecraft/mc-mods/caelus) | `caelus` | `caelus-forge-3.2.0+1.20.1.jar` | 0.04 MB |
 | 19 | [**Carry On** 🔗](https://www.curseforge.com/minecraft/mc-mods/carry-on) | `carryon` | `carryon-forge-1.20.1-2.1.2.7.jar` | 0.42 MB |
-| 20 | [**Chalk** 🔗](https://www.curseforge.com/minecraft/mc-mods/chalk) | `chalk` | `chalk-1.20.1-1.6.7.jar` | 0.31 MB |
-| 21 | [**Champions Unofficial** 🔗](https://www.curseforge.com/minecraft/mc-mods/champions-unofficial) | `champions` | `champions-forge-20.1.1.6.jar` | 0.57 MB |
-| 22 | [**Chat Heads** 🔗](https://www.curseforge.com/minecraft/mc-mods/chat-heads) | `chat_heads` | `chat_heads-0.15.7-forge-1.20.jar` | 0.69 MB |
-| 23 | [**Chimes** 🔗](https://www.curseforge.com/minecraft/mc-mods/chimes) | `chimes` | `Chimes-v2.1.1-1.20.1-Forge.jar` | 11.9 MB |
-| 24 | [**Chunky** 🔗](https://modrinth.com/plugin/chunky) | `chunky` | `Chunky-1.3.146.jar` | 0.33 MB |
-| 25 | [**Citadel** 🔗](https://www.curseforge.com/minecraft/mc-mods/citadel) | `citadel` | `citadel-2.6.3-1.20.1.jar` | 3.04 MB |
-| 26 | [**Cloth Config v10 API** 🔗](https://www.curseforge.com/minecraft/mc-mods/cloth-config) | `cloth_config` | `cloth-config-11.1.136-forge.jar` | 1.13 MB |
-| 27 | [**Clumps** 🔗](https://www.curseforge.com/minecraft/mc-mods/clumps) | `clumps` | `Clumps-forge-1.20.1-12.0.0.4.jar` | 0.02 MB |
-| 28 | [**Collective** 🔗](https://www.curseforge.com/minecraft/mc-mods/collective) | `collective` | `collective-1.20.1-8.39.jar` | 0.71 MB |
-| 29 | [**Collector's Reap** 🔗](https://www.curseforge.com/minecraft/mc-mods/collectors-reap) | `collectorsreap` | `collectorsreap-1.20.1-1.5.5.jar` | 1.48 MB |
-| 30 | [**Colytra** 🔗](https://www.curseforge.com/minecraft/mc-mods/colytra) | `colytra` | `colytra-forge-6.2.2+1.20.1.jar` | 0.18 MB |
-| 31 | [**Connectivity Mod** 🔗](https://www.curseforge.com/minecraft/mc-mods/connectivity) | `connectivity` | `connectivity-1.20.1-7.6.jar` | 0.12 MB |
-| 32 | [**Construction Wand** 🔗](https://www.curseforge.com/minecraft/mc-mods/construction-wand) | `constructionwand` | `constructionwand-1.20.1-2.11.jar` | 0.2 MB |
-| 33 | [**Controlling** 🔗](https://www.curseforge.com/minecraft/mc-mods/controlling) | `controlling` | `Controlling-forge-1.20.1-12.0.2.jar` | 0.11 MB |
-| 34 | [**Create: Copycats+** 🔗](https://www.curseforge.com/minecraft/mc-mods/copycats) | `copycats` | `copycats-3.0.8+mc.1.20.1-forge.jar` | 1.91 MB |
+| 20 | [**cataclysm** 🔗](https://www.curseforge.com/minecraft/mc-mods/l_enders-cataclysm) | `cataclysm` | `L_Enders_Cataclysm-3.31.jar` | 70.49 MB |
+| 21 | [**Chalk** 🔗](https://www.curseforge.com/minecraft/mc-mods/chalk) | `chalk` | `chalk-1.20.1-1.6.7.jar` | 0.31 MB |
+| 22 | [**Champions Unofficial** 🔗](https://www.curseforge.com/minecraft/mc-mods/champions-unofficial) | `champions` | `champions-forge-20.1.1.6.jar` | 0.57 MB |
+| 23 | [**Chat Heads** 🔗](https://www.curseforge.com/minecraft/mc-mods/chat-heads) | `chat_heads` | `chat_heads-0.15.7-forge-1.20.jar` | 0.69 MB |
+| 24 | [**Chimes** 🔗](https://www.curseforge.com/minecraft/mc-mods/chimes) | `chimes` | `Chimes-v2.1.1-1.20.1-Forge.jar` | 11.90 MB |
+| 25 | [**Chunky** 🔗](https://modrinth.com/plugin/chunky) | `chunky` | `Chunky-1.3.146.jar` | 0.33 MB |
+| 26 | [**Citadel** 🔗](https://www.curseforge.com/minecraft/mc-mods/citadel) | `citadel` | `citadel-2.6.3-1.20.1.jar` | 3.04 MB |
+| 27 | [**Cloth Config v10 API** 🔗](https://www.curseforge.com/minecraft/mc-mods/cloth-config) | `cloth_config` | `cloth-config-11.1.165-forge.jar` | 1.13 MB |
+| 28 | [**Clumps** 🔗](https://www.curseforge.com/minecraft/mc-mods/clumps) | `clumps` | `Clumps-forge-1.20.1-12.0.0.4.jar` | 0.02 MB |
+| 29 | [**Collective** 🔗](https://www.curseforge.com/minecraft/mc-mods/collective) | `collective` | `collective-1.20.1-9.5.jar` | 1.18 MB |
+| 30 | [**Collector's Reap** 🔗](https://www.curseforge.com/minecraft/mc-mods/collectors-reap) | `collectorsreap` | `collectorsreap-1.20.1-1.5.5.jar` | 1.48 MB |
+| 31 | [**Colytra** 🔗](https://www.curseforge.com/minecraft/mc-mods/colytra) | `colytra` | `colytra-forge-6.2.2+1.20.1.jar` | 0.18 MB |
+| 32 | [**Connectivity Mod** 🔗](https://www.curseforge.com/minecraft/mc-mods/connectivity) | `connectivity` | `connectivity-1.20.1-7.6.jar` | 0.12 MB |
+| 33 | [**Construction Wand** 🔗](https://www.curseforge.com/minecraft/mc-mods/construction-wand) | `constructionwand` | `constructionwand-1.20.1-2.11.jar` | 0.20 MB |
+| 34 | [**Controlling** 🔗](https://www.curseforge.com/minecraft/mc-mods/controlling) | `controlling` | `Controlling-forge-1.20.1-12.0.2.jar` | 0.11 MB |
 | 35 | [**Corn Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/corn-delight) | `corn_delight` | `corn_delight-1.2.11-1.20.1.jar` | 0.17 MB |
 | 36 | [**Corpse** 🔗](https://www.curseforge.com/minecraft/mc-mods/corpse) | `corpse` | `corpse-forge-1.20.1-1.0.23.jar` | 0.23 MB |
-| 37 | [**CraftingTweaks** 🔗](https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks) | `craftingtweaks` | `craftingtweaks-forge-1.20.1-18.2.9.jar` | 0.22 MB |
-| 38 | [**Create: Central Kitchen** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen) | `create_central_kitchen` | `create_central_kitchen-1.20.1-for-create-6.0.8-1.5.0.jar` | 0.8 MB |
-| 39 | [**Create: Connected** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-connected) | `create_connected` | `create_connected-1.2.3-mc1.20.1-all.jar` | 6.48 MB |
-| 40 | [**Create: Copper and Zinc** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-copper-zinc) | `create_copper_and_zinc` | `create_copper_and_zinc-2.0.0-forge-1.20.1.jar` | 0.09 MB |
-| 41 | [**Create Enchantment Industry** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-enchantment-industry) | `create_enchantment_industry` | `create_enchantment_industry-1.4.1-for-create-6.0.8.jar` | 0.48 MB |
-| 42 | [**Create Jetpack** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-jetpack) | `create_jetpack` | `create_jetpack-forge-4.4.6.jar` | 0.61 MB |
-| 43 | [**Create: Netherless** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-netherless) | `create_netherless` | `create_netherless-2.0.0-1.20.1.jar` | 0.03 MB |
-| 44 | [**Create: Power Loader** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-power-loader) | `create_power_loader` | `create_power_loader-2.0.3-mc1.20.1.jar` | 0.22 MB |
-| 45 | [**Create** 🔗](https://www.curseforge.com/minecraft/mc-mods/create) | `create` | `create-1.20.1-6.0.8.jar` | 18.28 MB |
-| 46 | [**Create Crafts & Additions** 🔗](https://www.curseforge.com/minecraft/mc-mods/createaddition) | `createaddition` | `createaddition-1.20.1-1.3.3.jar` | 1.5 MB |
-| 47 | [**Create Goggles** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-goggles) | `creategoggles` | `creategoggles-1.20.1-6.1.1-FORGE.jar` | 0.37 MB |
-| 48 | [**Create Stuff 'N Additions** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-stuff-additions) | `create_sa` | `create-stuff-additions1.20.1_v2.1.2.jar` | 1.3 MB |
-| 49 | [**CreateStuffAdditionsFix** 🔗](https://www.curseforge.com/minecraft/mc-mods/createstuffadditions-fix) | `createstuffadditionsfix` | `createstuffadditionsfix-forge-1.20.1-0.0.0.1.jar` | 0 MB |
-| 50 | [**Cultural Delights** 🔗](https://www.curseforge.com/minecraft/mc-mods/cultural-delights) | `culturaldelights` | `culturaldelights-0.16.7.jar` | 0.25 MB |
-| 51 | [**Cupboard utilities** 🔗](https://www.curseforge.com/minecraft/mc-mods/cupboard) | `cupboard` | `cupboard-1.20.1-4.1.jar` | 0.03 MB |
-| 52 | [**Curios API** 🔗](https://www.curseforge.com/minecraft/mc-mods/curios) | `curios` | `curios-forge-5.14.1+1.20.1.jar` | 0.38 MB |
-| 53 | [**Deeper and Darker** 🔗](https://www.curseforge.com/minecraft/mc-mods/deeperdarker) | `deeperdarker` | `deeperdarker-forge-1.20.1-1.3.3.jar` | 17.02 MB |
-| 54 | [**Default Skill Trees** 🔗](https://www.curseforge.com/minecraft/mc-mods/default-skill-trees) | `default_skill_trees` | `default_skill_trees-1.1.jar` | 0.01 MB |
-| 55 | [**Delightful** 🔗](https://www.curseforge.com/minecraft/mc-mods/delightful) | `delightful` | `Delightful-1.20.1-3.8.1.jar` | 1.69 MB |
-| 56 | [**Drink Beer Refill** 🔗](https://www.curseforge.com/minecraft/mc-mods/drink-beer-refill) | `drinkbeer` | `drinkbeer-refill-1.20.1-1.0.5.jar` | 1.45 MB |
-| 57 | [**EEEAB's Mobs** 🔗](https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs) | `eeeabsmobs` | `eeeabsmobs-1.20.1-0.98.1.jar` | 28.06 MB |
-| 58 | [**Embeddium** 🔗](https://www.curseforge.com/minecraft/mc-mods/embeddium) | `embeddium` | `embeddium-0.3.31+mc1.20.1.jar` | 1.26 MB |
-| 59 | [**Enchanting Infuser** 🔗](https://www.curseforge.com/minecraft/mc-mods/enchanting-infuser) | `enchantinginfuser` | `EnchantingInfuser-v8.0.3-1.20.1-Forge.jar` | 0.17 MB |
-| 60 | [**End's Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/ends-delight) | `ends_delight` | `ends_delight-2.6+forge.1.20.1.jar` | 0.26 MB |
-| 61 | [**ExpandAbility** 🔗](https://www.curseforge.com/minecraft/mc-mods/expandability) | `expandability` | `expandability-forge-9.0.4.jar` | 0.08 MB |
-| 62 | [**Farmer's Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) | `farmersdelight` | `FarmersDelight-1.20.1-1.3.3.jar` | 3.16 MB |
-| 63 | [**FastFurnace** 🔗](https://www.curseforge.com/minecraft/mc-mods/fastfurnace) | `fastfurnace` | `FastFurnace-1.20.1-8.0.2.jar` | 0.01 MB |
-| 64 | [**Fast Suite** 🔗](https://www.curseforge.com/minecraft/mc-mods/fastsuite) | `fastsuite` | `FastSuite-1.20.1-5.1.2.jar` | 0.03 MB |
-| 65 | [**Fast Workbench** 🔗](https://www.curseforge.com/minecraft/mc-mods/fastworkbench) | `fastbench` | `FastWorkbench-1.20.1-8.0.4.jar` | 0.03 MB |
-| 66 | [**Ferrite Core** 🔗](https://www.curseforge.com/minecraft/mc-mods/ferritecore) | `ferritecore` | `ferritecore-6.0.1-forge.jar` | 0.12 MB |
-| 67 | [**Fragmentum** 🔗](https://www.curseforge.com/minecraft/mc-mods/fragmentum) | `fragmentum` | `fragmentum-forge-1.20.1-1.5.2.jar` | 2.61 MB |
-| 68 | [**Fzzy Config** 🔗](https://www.curseforge.com/minecraft/mc-mods/fzzy-config) | `fzzy_config` | `fzzy_config-0.7.7+1.20.1+forge.jar` | 2.29 MB |
-| 69 | [**GeckoLib 4** 🔗](https://www.curseforge.com/minecraft/mc-mods/geckolib) | `geckolib` | `geckolib-forge-1.20.1-4.8.4.jar` | 0.99 MB |
-| 70 | [**Integrated Dungeons and Structures** 🔗](https://www.curseforge.com/minecraft/mc-mods/idas) | `idas` | `idas_forge-1.13.0+1.20.1.jar` | 13.75 MB |
-| 71 | [**Improved Mobs Mod** 🔗](https://www.curseforge.com/minecraft/mc-mods/improved-mobs) | `improvedmobs` | `improvedmobs-1.20.1-1.13.7-forge.jar` | 0.32 MB |
-| 72 | [**Infinite Trading** 🔗](https://www.curseforge.com/minecraft/mc-mods/infinite-trading) | `infinitetrading` | `infinitetrading-1.20.1-5.0.jar` | 0.03 MB |
-| 73 | [**Integrated API** 🔗](https://www.curseforge.com/minecraft/mc-mods/integrated-api) | `integrated_api` | `integrated_api-forge-1.20.1-1.8.0.jar` | 0.67 MB |
-| 74 | [**Iron's Lib** 🔗](https://www.curseforge.com/minecraft/mc-mods/irons-library) | `irons_lib` | `irons_lib-1.20.1-2.1.0.jar` | 0.41 MB |
-| 75 | [**Iron's Spells 'n Spellbooks** 🔗](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) | `irons_spellbooks` | `irons_spellbooks-1.20.1-3.16.3.jar` | 14.85 MB |
-| 76 | [**Jade** 🔗](https://www.curseforge.com/minecraft/mc-mods/jade) | `jade` | `Jade-1.20.1-Forge-11.13.3.jar` | 0.53 MB |
-| 77 | [**Jade Addons** 🔗](https://www.curseforge.com/minecraft/mc-mods/jade-addons) | `jadeaddons` | `JadeAddons-1.20.1-Forge-5.5.1.jar` | 0.09 MB |
-| 78 | [**Just Enough Items** 🔗](https://www.curseforge.com/minecraft/mc-mods/jei) | `jei` | `jei-1.20.1-forge-15.49.0.191.jar` | 1.59 MB |
-| 79 | [**Just Enough Resources** 🔗](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) | `jeresources` | `JustEnoughResources-1.20.1-1.4.0.247.jar` | 0.26 MB |
-| 80 | [**kotlinforforge-4.12.0-all** 🔗](https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge) | `kotlinforforge` | `kotlinforforge-4.12.0-all.jar` | 7.1 MB |
-| 81 | [**cataclysm** 🔗](https://www.curseforge.com/minecraft/mc-mods/l_enders-cataclysm) | `cataclysm` | `L_Enders_Cataclysm-3.31.jar` | 70.49 MB |
-| 82 | [**Labels** 🔗](https://www.curseforge.com/minecraft/mc-mods/labels) | `labels` | `labels-1.20-2.0.0.jar` | 0.24 MB |
-| 83 | [**LionfishAPI** 🔗](https://www.curseforge.com/minecraft/mc-mods/lionfish-api) | `lionfishapi` | `lionfishapi-3.0.jar` | 0.1 MB |
-| 84 | [**Liteminer** 🔗](https://www.curseforge.com/minecraft/mc-mods/liteminer) | `liteminer` | `liteminer-forge-1.20.1-1.0.3+1.20.1.jar` | 0.07 MB |
-| 85 | [**Lithostitched** 🔗](https://www.curseforge.com/minecraft/mc-mods/lithostitched) | `lithostitched` | `lithostitched-forge-1.20.1-1.4.11.jar` | 0.45 MB |
-| 86 | [**Lootr** 🔗](https://www.curseforge.com/minecraft/mc-mods/lootr) | `lootr` | `lootr-forge-1.20-0.7.35.94.jar` | 0.44 MB |
-| 87 | [**ModernFix** 🔗](https://www.curseforge.com/minecraft/mc-mods/modernfix) | `modernfix` | `modernfix-forge-5.27.77+mc1.20.1.jar` | 0.96 MB |
-| 88 | [**MonoLib** 🔗](https://www.curseforge.com/minecraft/mc-mods/monolib) | `monolib` | `monolib-forge-1.20.1-4.1.0.jar` | 0.19 MB |
-| 89 | [**Moonlight Library** 🔗](https://www.curseforge.com/minecraft/mc-mods/moonlight-lib) | `moonlight` | `moonlight-1.20-2.16.34-forge.jar` | 1.35 MB |
-| 90 | [**More Bows and Arrows** 🔗](https://www.curseforge.com/minecraft/mc-mods/more-bows-and-arrows) | `more_bows_and_arrows` | `more_bows_and_arrows-merged-1.20.1-5.0.1.jar` | 0.41 MB |
-| 91 | [**Mouse Tweaks** 🔗](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) | `mousetweaks` | `MouseTweaks-forge-mc1.20.1-2.25.1.jar` | 0.07 MB |
-| 92 | [**Mowzie's Mobs** 🔗](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs) | `mowziesmobs` | `mowziesmobs-1.8.2.jar` | 34.36 MB |
-| 93 | [**Multiplayer Boss Attribute Modifier** 🔗](https://www.curseforge.com/minecraft/mc-mods/multiplayer-boss-attribute-modifier) | `multiplayer_boss_fight` | `multiplayer_boss_fight-forge1.20.1-1.0.3.jar` | 0.02 MB |
-| 94 | [**Mysterious Mountain Lib** 🔗](https://www.curseforge.com/minecraft/mc-mods/mysterious-mountain-lib) | `mysterious_mountain_lib` | `mysterious_mountain_lib-1.6.34-1.20.1.jar` | 0.31 MB |
-| 95 | [**Narrow Zone** 🔗](https://www.curseforge.com/minecraft/mc-mods/narrow-zone) | `narrowzone` | `narrowzone-1.0-1.20.1.jar` | 0.09 MB |
-| 96 | [**Nether's Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/nethers-delight) | `nethersdelight` | `nethersdelight-1.20.1-4.0.jar` | 0.35 MB |
-| 97 | [**Night Lights** 🔗](https://www.curseforge.com/minecraft/mc-mods/night-lights) | `nightlights` | `nightlights-1.20.1-1.1.jar` | 0.36 MB |
-| 98 | [**Ocean's Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/oceans-delight) | `oceansdelight` | `oceansdelight-1.0.2-1.20.jar` | 0.09 MB |
-| 99 | [**Open Modular Turrets Reborn** 🔗](https://www.curseforge.com/minecraft/mc-mods/open-modular-turrets-reborn) | `omtreborn` | `omtreborn-1.1.0.jar` | 1.1 MB |
-| 100 | [**Placebo** 🔗](https://www.curseforge.com/minecraft/mc-mods/placebo) | `placebo` | `Placebo-1.20.1-8.6.3.jar` | 0.27 MB |
-| 101 | [**Playdate** 🔗](https://www.curseforge.com/minecraft/mc-mods/playdate) | `playdate` | `playdate-2.0.0-forge.jar` | 0.8 MB |
-| 102 | [**Player Animator** 🔗](https://www.curseforge.com/minecraft/mc-mods/playeranimator) | `playeranimator` | `player-animation-lib-forge-1.0.2-rc1+1.20.jar` | 0.17 MB |
-| 103 | [**Polymorph** 🔗](https://www.curseforge.com/minecraft/mc-mods/polymorph) | `polymorph` | `polymorph-forge-0.49.10+1.20.1.jar` | 0.29 MB |
-| 104 | [**Pufferfish's Attributes** 🔗](https://www.curseforge.com/minecraft/mc-mods/pufferfishs-attributes) | `puffish_attributes` | `puffish_attributes-0.8.2-1.20-forge.jar` | 0.23 MB |
-| 105 | [**Pufferfish's Skills** 🔗](https://www.curseforge.com/minecraft/mc-mods/pufferfishs-skills) | `puffish_skills` | `puffish_skills-0.18.3-1.20-forge.jar` | 0.59 MB |
-| 106 | [**Puzzles Lib** 🔗](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib) | `puzzleslib` | `PuzzlesLib-v8.1.33-1.20.1-Forge.jar` | 1.28 MB |
-| 107 | [**Quark** 🔗](https://www.curseforge.com/minecraft/mc-mods/quark) | `quark` | `Quark-4.0-462.jar` | 14.24 MB |
-| 108 | [**Redwolf Music Expansion** 🔗](https://www.curseforge.com/minecraft/mc-mods/redwolf-music-expansion) | `red_exp` | `red_exp-2.0.4-forge-1.20.1.jar` | 52.66 MB |
-| 109 | [**ScalingMobs** 🔗](https://www.curseforge.com/minecraft/mc-mods/scaling-mobs) | `scalingmobs` | `scalingmobs-1.0.jar` | 0.01 MB |
-| 110 | [**Searchables** 🔗](https://www.curseforge.com/minecraft/mc-mods/searchables) | `searchables` | `Searchables-forge-1.20.1-1.0.3.jar` | 0.07 MB |
-| 111 | [**ServerCore** 🔗](https://www.curseforge.com/minecraft/mc-mods/servercore) | `servercore` | `servercore-forge-1.5.2+1.20.1.jar` | 1.44 MB |
-| 112 | [**Simply Bows** 🔗](https://www.curseforge.com/minecraft/mc-mods/simply-bows) | `simplybows` | `simplybows-forge-neoforge-0.1.4.jar` | 3.86 MB |
-| 113 | [**Simply Swords** 🔗](https://www.curseforge.com/minecraft/mc-mods/simply-swords) | `simplyswords` | `simplyswords-forge-1.56.0-1.20.1.jar` | 14.5 MB |
-| 114 | [**Simply Tooltips** 🔗](https://www.curseforge.com/minecraft/mc-mods/simply-tooltips) | `simplytooltips` | `SimplyTooltips-forge-0.1.5-1.20.1.jar` | 5.17 MB |
-| 115 | [**Create Slice & Dice** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-slice-dice) | `sliceanddice` | `sliceanddice-forge-3.6.0.jar` | 0.56 MB |
-| 116 | [**Sooty Chimneys** 🔗](https://www.curseforge.com/minecraft/mc-mods/sooty-chimneys) | `sootychimneys` | `sootychimneys-forge-1.20.1-1.3.4.jar` | 0.35 MB |
-| 117 | [**Sophisticated Backpacks** 🔗](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | `sophisticatedbackpacks` | `sophisticatedbackpacks-1.20.1-3.24.67.2109.jar` | 1.11 MB |
-| 118 | [**Sophisticated Core** 🔗](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | `sophisticatedcore` | `sophisticatedcore-1.20.1-1.3.84.2308.jar` | 1.56 MB |
-| 119 | [**Sophisticated Storage** 🔗](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) | `sophisticatedstorage` | `sophisticatedstorage-1.20.1-1.4.85.2124.jar` | 1.78 MB |
-| 120 | [**spark** 🔗](https://www.curseforge.com/minecraft/mc-mods/spark) | `spark` | `spark-1.10.53-forge.jar` | 2.97 MB |
-| 121 | [**Create: Steam 'n' Rails** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails) | `railways` | `Steam_Rails-1.7.2+forge-mc1.20.1.jar` | 16.04 MB |
-| 122 | [**Structure Gel API** 🔗](https://www.curseforge.com/minecraft/mc-mods/structure-gel-api) | `structure_gel` | `structure_gel-1.20.1-2.16.2.jar` | 0.92 MB |
-| 123 | [**Supplementaries** 🔗](https://www.curseforge.com/minecraft/mc-mods/supplementaries) | `supplementaries` | `supplementaries-1.20-3.1.43-forge.jar` | 13.03 MB |
-| 124 | [**Tectonic** 🔗](https://www.curseforge.com/minecraft/mc-mods/tectonic) | `tectonic` | `tectonic-3.0.17-forge-1.20.1.jar` | 0.31 MB |
-| 125 | [**TenshiLib** 🔗](https://www.curseforge.com/minecraft/mc-mods/tenshilib) | `tenshilib` | `tenshilib-1.20.1-1.7.6-forge.jar` | 0.44 MB |
-| 126 | [**Terralith** 🔗](https://www.curseforge.com/minecraft/mc-mods/terralith) | `terralith` | `Terralith_1.20.x_v2.5.4.jar` | 3.01 MB |
-| 127 | [**Create: Totem Factory** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-totem-factory) | `totemfactory` | `TotemFactory-1.1.2+mc1.20.1-Forge.jar` | 0.87 MB |
-| 128 | [**Create: Trading Floor** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-trading-floor) | `trading_floor` | `trading_floor-forge-1.20.1-2.0.5.jar` | 0.28 MB |
-| 129 | [**The Twilight Forest** 🔗](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | `twilightforest` | `twilightforest-1.20.1-4.3.2508-universal.jar` | 22.25 MB |
-| 130 | [**Valhelsia Core** 🔗](https://www.curseforge.com/minecraft/mc-mods/valhelsia-core) | `valhelsia_core` | `valhelsia_core-forge-1.20.1-1.1.2.jar` | 0.19 MB |
-| 131 | [**Valhelsia Furniture** 🔗](https://www.curseforge.com/minecraft/mc-mods/valhelsia-furniture) | `valhelsia_furniture` | `valhelsia_furniture-forge-1.20.1-1.1.3.jar` | 4.31 MB |
-| 132 | [**Wares** 🔗](https://www.curseforge.com/minecraft/mc-mods/wares) | `wares` | `wares-1.20.1-1.2.10.jar` | 0.45 MB |
-| 133 | [**Waystones** 🔗](https://www.curseforge.com/minecraft/mc-mods/waystones) | `waystones` | `waystones-forge-1.20.1-14.1.20.jar` | 0.51 MB |
-| 134 | [**Xaero's Minimap** 🔗](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) | `xaerominimap` | `xaerominimap-forge-1.20.1-26.4.2.jar` | 2.09 MB |
-| 135 | [**Xaero's World Map** 🔗](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map) | `xaeroworldmap` | `xaeroworldmap-forge-1.20.1-1.45.0.jar` | 1.36 MB |
-| 136 | [**YUNG's API** 🔗](https://www.curseforge.com/minecraft/mc-mods/yungs-api) | `yungsapi` | `YungsApi-1.20-Forge-4.0.6.jar` | 0.35 MB |
-| 137 | [**YUNG's Better Dungeons** 🔗](https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons) | `betterdungeons` | `YungsBetterDungeons-1.20-Forge-4.0.4.jar` | 0.76 MB |
-| 138 | [**Zeta** 🔗](https://www.curseforge.com/minecraft/mc-mods/zeta) | `zeta` | `Zeta-1.0-31.jar` | 0.96 MB |
-| 139 | [**CreativeCore** 🔗](https://www.curseforge.com/minecraft/mc-mods/creativecore) | `creativecore` | `CreativeCore_FORGE_v2.12.32_mc1.20.1.jar` | 1.10 MB |
-| 140 | [**Loot Journal** 🔗](https://www.curseforge.com/minecraft/mc-mods/loot-journal) | `loot_journal` | `loot_journal-forge-1.20.1-6.2.1.jar` | 1.42 MB |
-| 141 | [**Powah! (Rerouted)** 🔗](https://modrinth.com/mod/powah) | `powah` | `Powah-5.0.11.jar` | 2.28 MB |
-| 142 | [**Countries Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/countries-delight) | `countriesdelight` | `countriesdelight-1.0.7-korea-lunar.jar` | 0.37 MB |
-| 143 | [**Korean Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/korean-delight) | `korean_food` | `korean-delight-1.0.0-forge-1.20.1.jar` | 0.51 MB |
-| 144 | [**Mace Combat Backport** 🔗](https://modrinth.com/mod/mace-combat-backport) | `mace_port` | `mace_port-3.0.4-1.20.1.jar` | 0.67 MB |
-| 145 | [**Backported Spears** 🔗](https://modrinth.com/mod/backported-spears) | `spears` | `spear-backport-forge-1.5.2-1.20.1.jar` | 0.97 MB |
-| 146 | [**Grand Teleport** 🔗](https://modrinth.com/mod/gtp) | `gtalike_teleport` | `grand-teleport-forge-1.20.1-forge-build300.jar` | 1.10 MB |
-| 147 | [**Dream Displays** 🔗](https://modrinth.com/mod/dreamdisplays) | `dreamdisplays` | `dreamdisplays-forge-1.20.1-1.10.12.jar` | 25.71 MB |
-| 148 | [**WATERFrAMES** 🔗](https://modrinth.com/mod/waterframes) | `waterframes` | `waterframes-FORGE-mc1.20.1-v3.0.0-alpha.2.jar` | 0.55 MB |
-| 149 | [**WATERMeDIA** 🔗](https://modrinth.com/mod/watermedia) | `watermedia` | `watermedia-3.0.4.jar` | 3.32 MB |
-| 150 | [**WATERMeDIA: Binaries** 🔗](https://modrinth.com/mod/watermedia-binaries) | `watermedia_binaries` | `watermedia_binaries-3.0.4.jar` | 145.45 MB |
+| 37 | [**Countries Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/countries-delight) | `countriesdelight` | `countriesdelight-1.0.7-korea-lunar.jar` | 0.37 MB |
+| 38 | [**CraftingTweaks** 🔗](https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks) | `craftingtweaks` | `craftingtweaks-forge-1.20.1-18.2.9.jar` | 0.22 MB |
+| 39 | [**Create** 🔗](https://www.curseforge.com/minecraft/mc-mods/create) | `create` | `create-1.20.1-6.0.8.jar` | 18.28 MB |
+| 40 | [**Create Crafts & Additions** 🔗](https://www.curseforge.com/minecraft/mc-mods/createaddition) | `createaddition` | `createaddition-1.20.1-1.3.3.jar` | 1.50 MB |
+| 41 | [**Create Enchantment Industry** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-enchantment-industry) | `create_enchantment_industry` | `create-enchantment-industry-2.5.4b.jar` | 1.58 MB |
+| 42 | [**Create Goggles** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-goggles) | `creategoggles` | `creategoggles-1.20.1-6.1.1-FORGE.jar` | 0.37 MB |
+| 43 | [**Create Jetpack** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-jetpack) | `create_jetpack` | `create_jetpack-forge-4.4.6.jar` | 0.61 MB |
+| 44 | [**Create Slice & Dice** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-slice-dice) | `sliceanddice` | `sliceanddice-forge-3.6.0.jar` | 0.56 MB |
+| 45 | [**Create Stuff 'N Additions** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-stuff-additions) | `create_sa` | `create-stuff-additions_forge-1.20.1_v2.1.5a.jar` | 0.99 MB |
+| 46 | [**Create: Bells & Whistles** 🔗](https://www.curseforge.com/minecraft/mc-mods/bellsandwhistles) | `bellsandwhistles` | `bellsandwhistles-0.4.5-1.20.x-Create6.0+.jar` | 0.19 MB |
+| 47 | [**Create: Central Kitchen** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen) | `create_central_kitchen` | `create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar` | 1.43 MB |
+| 48 | [**Create: Connected** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-connected) | `create_connected` | `create_connected-1.2.4-mc1.20.1-all.jar` | 6.48 MB |
+| 49 | [**Create: Copper and Zinc** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-copper-zinc) | `create_copper_and_zinc` | `create_copper_and_zinc-2.0.0-forge-1.20.1.jar` | 0.09 MB |
+| 50 | [**Create: Copycats+** 🔗](https://www.curseforge.com/minecraft/mc-mods/copycats) | `copycats` | `copycats-3.0.10+mc.1.20.1-forge.jar` | 1.91 MB |
+| 51 | [**Create: Dragons Plus** 🔗](https://modrinth.com/mod/create-dragons-plus) | `create_dragons_plus` | `CreateDragonsPlus-1.11.9.jar` | 0.94 MB |
+| 52 | [**Create: Netherless** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-netherless) | `create_netherless` | `create_netherless-2.0.0-1.20.1.jar` | 0.03 MB |
+| 53 | [**Create: Power Loader** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-power-loader) | `create_power_loader` | `create_power_loader-2.0.3-mc1.20.1.jar` | 0.22 MB |
+| 54 | [**Create: Steam 'n' Rails** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails) | `railways` | `Steam_Rails-1.7.4+forge-mc1.20.1.jar` | 16.27 MB |
+| 55 | [**Create: Totem Factory** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-totem-factory) | `totemfactory` | `TotemFactory-1.1.2+mc1.20.1-Forge.jar` | 0.87 MB |
+| 56 | [**Create: Trading Floor** 🔗](https://www.curseforge.com/minecraft/mc-mods/create-trading-floor) | `trading_floor` | `trading_floor-forge-1.20.1-2.0.5.jar` | 0.28 MB |
+| 57 | [**CreateStuffAdditionsFix** 🔗](https://www.curseforge.com/minecraft/mc-mods/createstuffadditions-fix) | `createstuffadditionsfix` | `createstuffadditionsfix-forge-1.20.1-0.0.0.1.jar` | 0.00 MB |
+| 58 | [**CreativeCore** 🔗](https://www.curseforge.com/minecraft/mc-mods/creativecore) | `creativecore` | `CreativeCore_FORGE_v2.12.44_mc1.20.1.jar` | 1.09 MB |
+| 59 | [**Cultural Delights** 🔗](https://www.curseforge.com/minecraft/mc-mods/cultural-delights) | `culturaldelights` | `culturaldelights-0.16.7.jar` | 0.25 MB |
+| 60 | [**Cupboard utilities** 🔗](https://www.curseforge.com/minecraft/mc-mods/cupboard) | `cupboard` | `cupboard-1.20.1-4.1.jar` | 0.03 MB |
+| 61 | [**Curios API** 🔗](https://www.curseforge.com/minecraft/mc-mods/curios) | `curios` | `curios-forge-5.14.1+1.20.1.jar` | 0.38 MB |
+| 62 | [**Deeper and Darker** 🔗](https://www.curseforge.com/minecraft/mc-mods/deeperdarker) | `deeperdarker` | `deeperdarker-forge-1.20.1-1.3.3.jar` | 17.02 MB |
+| 63 | [**Default Skill Trees** 🔗](https://www.curseforge.com/minecraft/mc-mods/default-skill-trees) | `default_skill_trees` | `default_skill_trees-1.1.jar` | 0.01 MB |
+| 64 | [**Delightful** 🔗](https://www.curseforge.com/minecraft/mc-mods/delightful) | `delightful` | `Delightful-1.20.1-3.8.1.jar` | 1.69 MB |
+| 65 | [**Dream Displays** 🔗](https://modrinth.com/mod/dreamdisplays) | `dreamdisplays` | `dreamdisplays-forge-1.20.1-1.10.13.jar` | 25.14 MB |
+| 66 | [**Drink Beer Refill** 🔗](https://www.curseforge.com/minecraft/mc-mods/drink-beer-refill) | `drinkbeer` | `drinkbeer-refill-1.20.1-1.0.5.jar` | 1.45 MB |
+| 67 | [**EEEAB's Mobs** 🔗](https://www.curseforge.com/minecraft/mc-mods/eeeabs-mobs) | `eeeabsmobs` | `eeeabsmobs-1.20.1-0.98.1.jar` | 28.06 MB |
+| 68 | [**Embeddium** 🔗](https://www.curseforge.com/minecraft/mc-mods/embeddium) | `embeddium` | `embeddium-0.3.31+mc1.20.1.jar` | 1.26 MB |
+| 69 | [**Enchanting Infuser** 🔗](https://www.curseforge.com/minecraft/mc-mods/enchanting-infuser) | `enchantinginfuser` | `EnchantingInfuser-v8.0.3-1.20.1-Forge.jar` | 0.17 MB |
+| 70 | [**End's Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/ends-delight) | `ends_delight` | `ends_delight-2.6.1+forge.1.20.1.jar` | 0.25 MB |
+| 71 | [**ExpandAbility** 🔗](https://www.curseforge.com/minecraft/mc-mods/expandability) | `expandability` | `expandability-forge-9.0.4.jar` | 0.08 MB |
+| 72 | [**Farmer's Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) | `farmersdelight` | `FarmersDelight-1.20.1-1.3.4.jar` | 3.16 MB |
+| 73 | [**Fast Suite** 🔗](https://www.curseforge.com/minecraft/mc-mods/fastsuite) | `fastsuite` | `FastSuite-1.20.1-5.1.2.jar` | 0.03 MB |
+| 74 | [**Fast Workbench** 🔗](https://www.curseforge.com/minecraft/mc-mods/fastworkbench) | `fastbench` | `FastWorkbench-1.20.1-8.0.4.jar` | 0.03 MB |
+| 75 | [**FastFurnace** 🔗](https://www.curseforge.com/minecraft/mc-mods/fastfurnace) | `fastfurnace` | `FastFurnace-1.20.1-8.0.2.jar` | 0.01 MB |
+| 76 | [**Ferrite Core** 🔗](https://www.curseforge.com/minecraft/mc-mods/ferritecore) | `ferritecore` | `ferritecore-6.0.1-forge.jar` | 0.12 MB |
+| 77 | **fragmentum-5.6.0+1.20.1-forge.jar** | `` | `fragmentum-5.6.0+1.20.1-forge.jar` | 8.45 MB |
+| 78 | [**Fzzy Config** 🔗](https://www.curseforge.com/minecraft/mc-mods/fzzy-config) | `fzzy_config` | `fzzy_config-0.7.7+1.20.1+forge.jar` | 2.29 MB |
+| 79 | [**GeckoLib 4** 🔗](https://www.curseforge.com/minecraft/mc-mods/geckolib) | `geckolib` | `geckolib-forge-1.20.1-4.8.6.jar` | 1.00 MB |
+| 80 | [**Grand Teleport** 🔗](https://modrinth.com/mod/gtp) | `gtalike_teleport` | `grand-teleport-forge-1.20.1-forge-build300.jar` | 1.10 MB |
+| 81 | [**Improved Mobs Mod** 🔗](https://www.curseforge.com/minecraft/mc-mods/improved-mobs) | `improvedmobs` | `improvedmobs-1.20.1-1.13.7-forge.jar` | 0.32 MB |
+| 82 | [**Infinite Trading** 🔗](https://www.curseforge.com/minecraft/mc-mods/infinite-trading) | `infinitetrading` | `infinitetrading-1.20.1-6.1.jar` | 0.05 MB |
+| 83 | [**Integrated API** 🔗](https://www.curseforge.com/minecraft/mc-mods/integrated-api) | `integrated_api` | `integrated_api-forge-1.20.1-1.10.1.jar` | 0.70 MB |
+| 84 | [**Integrated Dungeons and Structures** 🔗](https://www.curseforge.com/minecraft/mc-mods/idas) | `idas` | `idas_forge-1.13.0+1.20.1.jar` | 13.75 MB |
+| 85 | [**Iron's Lib** 🔗](https://www.curseforge.com/minecraft/mc-mods/irons-library) | `irons_lib` | `irons_lib-1.20.1-2.5.0.jar` | 1.12 MB |
+| 86 | [**Iron's Spells 'n Spellbooks** 🔗](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) | `irons_spellbooks` | `irons_spellbooks-1.20.1-3.16.5.jar` | 15.04 MB |
+| 87 | [**Jade** 🔗](https://www.curseforge.com/minecraft/mc-mods/jade) | `jade` | `Jade-1.20.1-Forge-11.13.4.jar` | 0.53 MB |
+| 88 | [**Jade Addons** 🔗](https://www.curseforge.com/minecraft/mc-mods/jade-addons) | `jadeaddons` | `JadeAddons-1.20.1-Forge-5.5.1.jar` | 0.09 MB |
+| 89 | [**Just Enough Items** 🔗](https://www.curseforge.com/minecraft/mc-mods/jei) | `jei` | `jei-1.20.1-forge-15.75.0.244.jar` | 6.32 MB |
+| 90 | [**Just Enough Resources** 🔗](https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer) | `jeresources` | `JustEnoughResources-1.20.1-1.4.0.247.jar` | 0.26 MB |
+| 91 | [**Korean Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/korean-delight) | `korean_food` | `korean-delight-1.0.0-forge-1.20.1.jar` | 0.51 MB |
+| 92 | [**kotlinforforge-4.12.0-all** 🔗](https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge) | `kotlinforforge` | `kotlinforforge-4.13.0-all.jar` | 7.75 MB |
+| 93 | [**Labels** 🔗](https://www.curseforge.com/minecraft/mc-mods/labels) | `labels` | `labels-1.20-2.0.0.jar` | 0.24 MB |
+| 94 | [**LionfishAPI** 🔗](https://www.curseforge.com/minecraft/mc-mods/lionfish-api) | `lionfishapi` | `lionfishapi-3.0.jar` | 0.10 MB |
+| 95 | [**Liteminer** 🔗](https://www.curseforge.com/minecraft/mc-mods/liteminer) | `liteminer` | `liteminer-forge-1.20.1-1.0.3+1.20.1.jar` | 0.07 MB |
+| 96 | [**Lithostitched** 🔗](https://www.curseforge.com/minecraft/mc-mods/lithostitched) | `lithostitched` | `lithostitched-forge-1.20.1-1.4.12.jar` | 0.46 MB |
+| 97 | **loot_journal-7.1.0+1.20.1-forge.jar** | `` | `loot_journal-7.1.0+1.20.1-forge.jar` | 0.57 MB |
+| 98 | [**Lootr** 🔗](https://www.curseforge.com/minecraft/mc-mods/lootr) | `lootr` | `lootr-forge-1.20-0.7.35.94.jar` | 0.44 MB |
+| 99 | [**Mace Combat Backport** 🔗](https://modrinth.com/mod/mace-combat-backport) | `mace_port` | `mace_port-3.0.4-1.20.1.jar` | 0.67 MB |
+| 100 | [**MezzConfig** 🔗](https://modrinth.com/mod/mezzconfig) | `mezz_config` | `mezz_config-1.20.1-forge-0.7.6.jar` | 0.37 MB |
+| 101 | [**ModernFix** 🔗](https://www.curseforge.com/minecraft/mc-mods/modernfix) | `modernfix` | `modernfix-forge-5.28.14+mc1.20.1.jar` | 1.01 MB |
+| 102 | [**MonoLib** 🔗](https://www.curseforge.com/minecraft/mc-mods/monolib) | `monolib` | `monolib-forge-1.20.1-4.1.2.jar` | 0.19 MB |
+| 103 | [**Moonlight Library** 🔗](https://www.curseforge.com/minecraft/mc-mods/moonlight-lib) | `moonlight` | `moonlight-1.20-2.16.39-forge.jar` | 1.36 MB |
+| 104 | [**More Bows and Arrows** 🔗](https://www.curseforge.com/minecraft/mc-mods/more-bows-and-arrows) | `more_bows_and_arrows` | `more_bows_and_arrows-merged-1.20.1-5.0.1.jar` | 0.41 MB |
+| 105 | [**Mouse Tweaks** 🔗](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) | `mousetweaks` | `MouseTweaks-forge-mc1.20.1-2.25.1.jar` | 0.07 MB |
+| 106 | [**Mowzie's Mobs** 🔗](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs) | `mowziesmobs` | `mowziesmobs-1.8.2.jar` | 34.36 MB |
+| 107 | [**Multiplayer Boss Attribute Modifier** 🔗](https://www.curseforge.com/minecraft/mc-mods/multiplayer-boss-attribute-modifier) | `multiplayer_boss_fight` | `multiplayer_boss_fight-forge1.20.1-1.0.3.jar` | 0.02 MB |
+| 108 | [**Mysterious Mountain Lib** 🔗](https://www.curseforge.com/minecraft/mc-mods/mysterious-mountain-lib) | `mysterious_mountain_lib` | `mysterious_mountain_lib-1.7.0-1.20.1.jar` | 0.31 MB |
+| 109 | [**Narrow Zone** 🔗](https://www.curseforge.com/minecraft/mc-mods/narrow-zone) | `narrowzone` | `narrowzone-1.0-1.20.1.jar` | 0.09 MB |
+| 110 | [**Nether's Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/nethers-delight) | `nethersdelight` | `nethersdelight-1.20.1-4.0.jar` | 0.35 MB |
+| 111 | [**Night Lights** 🔗](https://www.curseforge.com/minecraft/mc-mods/night-lights) | `nightlights` | `nightlights-1.20.1-1.1.jar` | 0.36 MB |
+| 112 | [**Ocean's Delight** 🔗](https://www.curseforge.com/minecraft/mc-mods/oceans-delight) | `oceansdelight` | `oceansdelight-1.0.2-1.20.jar` | 0.09 MB |
+| 113 | [**Open Modular Turrets Reborn** 🔗](https://www.curseforge.com/minecraft/mc-mods/open-modular-turrets-reborn) | `omtreborn` | `omtreborn-1.1.0.jar` | 1.10 MB |
+| 114 | [**Placebo** 🔗](https://www.curseforge.com/minecraft/mc-mods/placebo) | `placebo` | `Placebo-1.20.1-8.6.3.jar` | 0.27 MB |
+| 115 | [**Playdate** 🔗](https://www.curseforge.com/minecraft/mc-mods/playdate) | `playdate` | `playdate-2.0.0-forge.jar` | 0.80 MB |
+| 116 | [**Player Animator** 🔗](https://www.curseforge.com/minecraft/mc-mods/playeranimator) | `playeranimator` | `player-animation-lib-forge-1.0.2-rc1+1.20.jar` | 0.17 MB |
+| 117 | [**Polymorph** 🔗](https://www.curseforge.com/minecraft/mc-mods/polymorph) | `polymorph` | `polymorph-forge-0.49.11+1.20.1.jar` | 0.29 MB |
+| 118 | [**Powah! (Rerouted)** 🔗](https://modrinth.com/mod/powah) | `powah` | `Powah-5.0.11.jar` | 2.28 MB |
+| 119 | [**Pufferfish's Attributes** 🔗](https://www.curseforge.com/minecraft/mc-mods/pufferfishs-attributes) | `puffish_attributes` | `puffish_attributes-0.8.4-1.20-forge.jar` | 0.23 MB |
+| 120 | [**Pufferfish's Skills** 🔗](https://www.curseforge.com/minecraft/mc-mods/pufferfishs-skills) | `puffish_skills` | `puffish_skills-0.19.2-1.20-forge.jar` | 0.62 MB |
+| 121 | [**Puzzles Lib** 🔗](https://www.curseforge.com/minecraft/mc-mods/puzzles-lib) | `puzzleslib` | `PuzzlesLib-v8.1.36-1.20.1-Forge.jar` | 1.71 MB |
+| 122 | [**Quark** 🔗](https://www.curseforge.com/minecraft/mc-mods/quark) | `quark` | `Quark-4.0-462.jar` | 14.24 MB |
+| 123 | [**Redwolf Music Expansion** 🔗](https://www.curseforge.com/minecraft/mc-mods/redwolf-music-expansion) | `red_exp` | `red_exp-2.0.4-forge-1.20.1.jar` | 52.66 MB |
+| 124 | [**ScalingMobs** 🔗](https://www.curseforge.com/minecraft/mc-mods/scaling-mobs) | `scalingmobs` | `scalingmobs-1.2-forge.jar` | 0.01 MB |
+| 125 | [**Searchables** 🔗](https://www.curseforge.com/minecraft/mc-mods/searchables) | `searchables` | `Searchables-forge-1.20.1-1.0.3.jar` | 0.07 MB |
+| 126 | [**ServerCore** 🔗](https://www.curseforge.com/minecraft/mc-mods/servercore) | `servercore` | `servercore-forge-1.5.2+1.20.1.jar` | 1.44 MB |
+| 127 | [**Simply Bows** 🔗](https://www.curseforge.com/minecraft/mc-mods/simply-bows) | `simplybows` | `simplybows-forge-neoforge-0.1.4.jar` | 3.86 MB |
+| 128 | [**Simply Swords** 🔗](https://www.curseforge.com/minecraft/mc-mods/simply-swords) | `simplyswords` | `simplyswords-forge-neoforge-1.70.2-1.20.1.jar` | 15.04 MB |
+| 129 | [**Simply Tooltips** 🔗](https://www.curseforge.com/minecraft/mc-mods/simply-tooltips) | `simplytooltips` | `SimplyTooltips-forge-0.1.5-1.20.1.jar` | 5.17 MB |
+| 130 | [**Sooty Chimneys** 🔗](https://www.curseforge.com/minecraft/mc-mods/sooty-chimneys) | `sootychimneys` | `sootychimneys-forge-1.20.1-1.3.4.jar` | 0.35 MB |
+| 131 | [**Sophisticated Backpacks** 🔗](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | `sophisticatedbackpacks` | `sophisticatedbackpacks-1.20.1-3.26.27.2293.jar` | 1.29 MB |
+| 132 | [**Sophisticated Core** 🔗](https://www.curseforge.com/minecraft/mc-mods/sophisticated-core) | `sophisticatedcore` | `sophisticatedcore-1.20.1-1.5.49.2538.jar` | 1.73 MB |
+| 133 | [**Sophisticated Storage** 🔗](https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage) | `sophisticatedstorage` | `sophisticatedstorage-1.20.1-1.5.31.2279.jar` | 2.03 MB |
+| 134 | [**spark** 🔗](https://www.curseforge.com/minecraft/mc-mods/spark) | `spark` | `spark-1.10.53-forge.jar` | 2.97 MB |
+| 135 | [**Structure Gel API** 🔗](https://www.curseforge.com/minecraft/mc-mods/structure-gel-api) | `structure_gel` | `structure_gel-1.20.1-2.16.2.jar` | 0.92 MB |
+| 136 | [**Supplementaries** 🔗](https://www.curseforge.com/minecraft/mc-mods/supplementaries) | `supplementaries` | `supplementaries-1.20-3.1.45-forge.jar` | 13.05 MB |
+| 137 | [**Tectonic** 🔗](https://www.curseforge.com/minecraft/mc-mods/tectonic) | `tectonic` | `tectonic-3.0.17-forge-1.20.1.jar` | 0.31 MB |
+| 138 | [**TenshiLib** 🔗](https://www.curseforge.com/minecraft/mc-mods/tenshilib) | `tenshilib` | `tenshilib-1.20.1-1.7.6-forge.jar` | 0.44 MB |
+| 139 | [**Terralith** 🔗](https://www.curseforge.com/minecraft/mc-mods/terralith) | `terralith` | `Terralith_1.20.x_v2.5.4.jar` | 3.01 MB |
+| 140 | [**The Twilight Forest** 🔗](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest) | `twilightforest` | `twilightforest-1.20.1-4.3.2508-universal.jar` | 22.25 MB |
+| 141 | [**Valhelsia Core** 🔗](https://www.curseforge.com/minecraft/mc-mods/valhelsia-core) | `valhelsia_core` | `valhelsia_core-forge-1.20.1-1.1.2.jar` | 0.19 MB |
+| 142 | [**Valhelsia Furniture** 🔗](https://www.curseforge.com/minecraft/mc-mods/valhelsia-furniture) | `valhelsia_furniture` | `valhelsia_furniture-forge-1.20.1-1.1.3.jar` | 4.31 MB |
+| 143 | [**Wares** 🔗](https://www.curseforge.com/minecraft/mc-mods/wares) | `wares` | `wares-1.20.1-1.2.10.jar` | 0.45 MB |
+| 144 | [**WATERFrAMES** 🔗](https://modrinth.com/mod/waterframes) | `waterframes` | `waterframes-FORGE-mc1.20.1-v3.0.0-alpha.2.jar` | 0.55 MB |
+| 145 | [**WATERMeDIA** 🔗](https://modrinth.com/mod/watermedia) | `watermedia` | `watermedia-3.0.4.jar` | 3.32 MB |
+| 146 | [**WATERMeDIA: Binaries** 🔗](https://modrinth.com/mod/watermedia-binaries) | `watermedia_binaries` | `watermedia_binaries-3.0.4.jar` | 145.45 MB |
+| 147 | [**Waystones** 🔗](https://www.curseforge.com/minecraft/mc-mods/waystones) | `waystones` | `waystones-forge-1.20.1-14.1.21.jar` | 0.51 MB |
+| 148 | [**Xaero's Minimap** 🔗](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap) | `xaerominimap` | `xaerominimap-forge-1.20.1-26.6.0.jar` | 2.09 MB |
+| 149 | [**Xaero's World Map** 🔗](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map) | `xaeroworldmap` | `xaeroworldmap-forge-1.20.1-1.47.0.jar` | 1.36 MB |
+| 150 | [**YUNG's API** 🔗](https://www.curseforge.com/minecraft/mc-mods/yungs-api) | `yungsapi` | `YungsApi-1.20-Forge-4.0.6.jar` | 0.35 MB |
+| 151 | [**YUNG's Better Dungeons** 🔗](https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons) | `betterdungeons` | `YungsBetterDungeons-1.20-Forge-4.0.4.jar` | 0.76 MB |
+| 152 | [**Zeta** 🔗](https://www.curseforge.com/minecraft/mc-mods/zeta) | `zeta` | `Zeta-1.0-31.jar` | 0.96 MB |
 ---
 
 ## 🔄 동기화 정보
-- **최신 갱신 일시:** 2026-12-14 (KST)
+- **최신 갱신 일시:** 2026-12-20 (KST)
 - **동기화 방식:** 서버 엔진 통합 자동 빌드 & 동기화 파이프라인

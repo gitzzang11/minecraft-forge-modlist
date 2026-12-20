@@ -27,7 +27,6 @@ $ObsoleteModIds = @(
     'watervision',
     'watermedia_youtube_plugin',
     'teleport_animation',
-    'mezz_config',
     'managerwhispers',
     'containeraudit'
 )
