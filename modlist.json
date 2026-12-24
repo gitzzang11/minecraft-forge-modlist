@@ -770,6 +770,16 @@
     "Authors": ""
   },
   {
+    "Name": "Framework",
+    "ModId": "framework",
+    "Version": "0.8.0",
+    "FileName": "framework-forge-1.20.1-0.8.0.jar",
+    "FileSize": "0.37 MB",
+    "Url": "https://www.curseforge.com/minecraft/mc-mods/framework",
+    "Description": "Library mod required by MrCrayfish's Furniture Mod: Refurbished.",
+    "Authors": "MrCrayfish"
+  },
+  {
     "Name": "Fzzy Config",
     "ModId": "fzzy_config",
     "Version": "0.7.7+1.20.1+forge",
@@ -1000,6 +1010,16 @@
     "Authors": "mezz"
   },
   {
+    "Name": "MOA DECOR: BATH",
+    "ModId": "moa_decor_bath",
+    "Version": "1.20.1",
+    "FileName": "MOAdecor BATH 1.20.1.jar",
+    "FileSize": "1.14 MB",
+    "Url": "https://www.curseforge.com/minecraft/mc-mods/moa-decor-bath",
+    "Description": "Adds bathroom decoration blocks such as toilets, bathtubs, sinks, towels, and accessories.",
+    "Authors": "MOA666Creator, MCreator"
+  },
+  {
     "Name": "ModernFix",
     "ModId": "modernfix",
     "Version": "5.28.14+mc1.20.1",
@@ -1058,6 +1078,16 @@
     "Url": "https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs",
     "Description": "Mowzie's Mobs adds a variety of high-quality fantasy creatures to your Minecraft world.",
     "Authors": "BobMowzie, Wadoo, Vakypanda, Noonyez, pau101"
+  },
+  {
+    "Name": "MrCrayfish's Furniture Mod: Refurbished",
+    "ModId": "refurbished_furniture",
+    "Version": "1.0.20",
+    "FileName": "refurbished_furniture-forge-1.20.1-1.0.20.jar",
+    "FileSize": "6.38 MB",
+    "Url": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture",
+    "Description": "Reimagined furniture mod with functional appliances, electricity system, and decorative blocks.",
+    "Authors": "MrCrayfish"
   },
   {
     "Name": "Multiplayer Boss Attribute Modifier",
@@ -1230,6 +1260,16 @@
     "Authors": "Sweetygamer"
   },
   {
+    "Name": "RunicLib",
+    "ModId": "runiclib",
+    "Version": "4.3.11",
+    "FileName": "forge-runiclib-1.20.1-4.3.11.jar",
+    "FileSize": "0.32 MB",
+    "Url": "https://modrinth.com/mod/runiclib",
+    "Description": "MultiLoader utility library required by Urban Decor.",
+    "Authors": "Yirmiri"
+  },
+  {
     "Name": "ScalingMobs",
     "ModId": "scalingmobs",
     "Version": "1.2",
@@ -1398,6 +1438,16 @@
     "Url": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest",
     "Description": "An enchanted forest dimension.",
     "Authors": "Benimatic, AtomicBlom, Drullkus, Killer_Demon, quadraxis, Tamaized, williewillus, Andromander, GizmoTheMoonPig, jodlodi"
+  },
+  {
+    "Name": "Urban Decor",
+    "ModId": "urban_decor",
+    "Version": "1.0.6",
+    "FileName": "forge-urban_decor-1.20.1-1.0.6.jar",
+    "FileSize": "1.56 MB",
+    "Url": "https://www.curseforge.com/minecraft/mc-mods/urban-decor",
+    "Description": "Adds unique urban-themed furniture and decorative building blocks.",
+    "Authors": "Yirmiri & aridoitsu"
   },
   {
     "Name": "Valhelsia Core",
