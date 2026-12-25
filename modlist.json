@@ -360,6 +360,26 @@
     "Authors": "Max Henkel"
   },
   {
+    "Name": "Corpse x Cosmetic Armor Reworked Compat",
+    "ModId": "cosmeticcorpsecompat",
+    "Version": "4.0.1",
+    "FileName": "cosmeticcorpsecompat-1.20.1-Forge-4.0.1.jar",
+    "FileSize": "0.01 MB",
+    "Url": "https://www.curseforge.com/minecraft/mc-mods/corpse-x-cosmetic-armor-reworked-compat",
+    "Description": "Preserves Cosmetic Armor Reworked slots inside Corpse graves on death.",
+    "Authors": "Leclowndu93150"
+  },
+  {
+    "Name": "Cosmetic Armor Reworked",
+    "ModId": "cosmeticarmorreworked",
+    "Version": "1.20.1-v1a",
+    "FileName": "cosmeticarmorreworked-1.20.1-v1a.jar",
+    "FileSize": "0.08 MB",
+    "Url": "https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked",
+    "Description": "Adds cosmetic armor slots and per-piece armor visibility toggle buttons.",
+    "Authors": "zlainsama"
+  },
+  {
     "Name": "Countries Delight",
     "ModId": "countriesdelight",
     "Version": "1.0.7-korea-lunar",
@@ -912,9 +932,9 @@
   {
     "Name": "Korean Delight",
     "ModId": "korean_food",
-    "Version": "1.0.0-forge-1.20.1",
-    "FileName": "korean-delight-1.0.0-forge-1.20.1.jar",
-    "FileSize": "0.51 MB",
+    "Version": "1.0.1-forge-1.20.1",
+    "FileName": "korean-delight-1.0.1-forge-1.20.1.jar",
+    "FileSize": "0.53 MB",
     "Url": "https://www.curseforge.com/minecraft/mc-mods/korean-delight",
     "Description": "Traditional Korean food, crops, and the Presser for Farmers Delight.",
     "Authors": "someoneice, SACOMO"
