@@ -1120,6 +1120,26 @@
     "Authors": "Lucas"
   },
   {
+    "Name": "Neon Light",
+    "ModId": "neon_light",
+    "Version": "1.4",
+    "FileName": "NeonLight-1.4.jar",
+    "FileSize": "1.49 MB",
+    "Url": "https://www.curseforge.com/minecraft/mc-mods/neonlight",
+    "Description": "Adds colorful decorative neon light blocks to illuminate modern and cyberpunk builds.",
+    "Authors": "Luigipower5798 & Tomoki San"
+  },
+  {
+    "Name": "Neon Signs Unlimited",
+    "ModId": "neonsigns",
+    "Version": "0.9.5",
+    "FileName": "neon-signs-unlimited-0.9.5-v1.20.1-forge.jar",
+    "FileSize": "0.39 MB",
+    "Url": "https://www.curseforge.com/minecraft/mc-mods/neon-signs-unlimited",
+    "Description": "Craft customizable glowing neon signs with custom text, fonts, flicker effects, and powered building blocks.",
+    "Authors": "AndyMFA"
+  },
+  {
     "Name": "Nether's Delight",
     "ModId": "nethersdelight",
     "Version": "1.20.1-4.0",
@@ -1298,6 +1318,16 @@
     "Url": "https://www.curseforge.com/minecraft/mc-mods/servercore",
     "Description": "A Forge mod that aims to optimize the minecraft server.",
     "Authors": "Wesley1808"
+  },
+  {
+    "Name": "Simple Voice Chat",
+    "ModId": "voicechat",
+    "Version": "1.20.1-2.6.28",
+    "FileName": "voicechat-forge-1.20.1-2.6.28.jar",
+    "FileSize": "4.71 MB",
+    "Url": "https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat",
+    "Description": "Proximity voice chat for Minecraft (uses UDP port 24454 by default).",
+    "Authors": "Max Henkel"
   },
   {
     "Name": "Simply Bows",
