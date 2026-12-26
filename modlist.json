@@ -990,6 +990,16 @@
     "Authors": "Apollo"
   },
   {
+    "Name": "Locks Reforged",
+    "ModId": "locks",
+    "Version": "1.7.3",
+    "FileName": "locks_reforged-1.7.3.jar",
+    "FileSize": "0.71 MB",
+    "Url": "https://modrinth.com/mod/locks-reforged",
+    "Description": "Universal locks and keys for vanilla and modded containers with Carry On & Curios compatibility.",
+    "Authors": "Melonslise"
+  },
+  {
     "Name": "loot_journal-7.1.0+1.20.1-forge.jar",
     "ModId": "",
     "Version": "",
@@ -1198,6 +1208,16 @@
     "Url": "https://www.curseforge.com/minecraft/mc-mods/open-modular-turrets-reborn",
     "Description": "Adds modular, upgradeable automated defense turrets. Protect your base with a variety of turret types, ammo, and upgrade modules.",
     "Authors": "ShapeShifterDev"
+  },
+  {
+    "Name": "Open Parties and Claims",
+    "ModId": "openpartiesandclaims",
+    "Version": "0.34.1",
+    "FileName": "open-parties-and-claims-forge-1.20.1-0.34.1.jar",
+    "FileSize": "1.96 MB",
+    "Url": "https://modrinth.com/mod/open-parties-and-claims",
+    "Description": "Adds chunk claiming, player parties, and container protection integrated with Xaero's World Map & Minimap.",
+    "Authors": "Xaero96"
   },
   {
     "Name": "Placebo",
