@@ -240,6 +240,16 @@
     "Authors": "CicadaBluw"
   },
   {
+    "Name": "Chunk Shop",
+    "ModId": "chunkshop",
+    "Version": "2.0.0",
+    "FileName": "chunk-shop-2.0.0.jar",
+    "FileSize": "0.06 MB",
+    "Url": "https://github.com/gitzzang11/minecraft-forge-modlist",
+    "Description": "Buy extra Open Parties and Claims chunk slots with diamonds/diamond blocks (8→16→32... 2x) and manage land permissions via a Korean GUI (F9).",
+    "Authors": "gitzzang11"
+  },
+  {
     "Name": "Chunky",
     "ModId": "chunky",
     "Version": "1.3.146",
